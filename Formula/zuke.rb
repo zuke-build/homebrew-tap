@@ -5,25 +5,25 @@ class Zuke < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/zuke-build/zuke/releases/download/cli-v2.14.3/zuke-2.14.3-aarch64-apple-darwin.tar.gz"
-      sha256 "0cd98c1b25f7738962b4f1e458926d0f4a58d27dc6cac4996bc3fcc4ff691efe"
+      url "https://github.com/zuke-build/zuke/releases/download/cli-v2.15.0/zuke-2.15.0-aarch64-apple-darwin.tar.gz"
+      sha256 "a0bf9565dff728defb88dc0b06e0bcd8f0d198424d6d0b203bfffaf29128f7db"
     end
 
     on_intel do
-      url "https://github.com/zuke-build/zuke/releases/download/cli-v2.14.3/zuke-2.14.3-x86_64-apple-darwin.tar.gz"
-      sha256 "671b888d982dc7af8c1bfa48d898896575e8bb78d331c631c2651dd1cbc9c2c1"
+      url "https://github.com/zuke-build/zuke/releases/download/cli-v2.15.0/zuke-2.15.0-x86_64-apple-darwin.tar.gz"
+      sha256 "30cd677be59687993add17b92e7ad7c80c6390db2970f863dc0830e54e14a301"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/zuke-build/zuke/releases/download/cli-v2.14.3/zuke-2.14.3-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "8750f57fd14a4489ddacd0df3fadd7ae1e64259adafaaa67ad1b8bd4bcde8537"
+      url "https://github.com/zuke-build/zuke/releases/download/cli-v2.15.0/zuke-2.15.0-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "5d30ca718b979da97342bf8c03bfe5799cea6749d69a57493dc0a89469a82d60"
     end
 
     on_intel do
-      url "https://github.com/zuke-build/zuke/releases/download/cli-v2.14.3/zuke-2.14.3-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "5a5673923e01373a69f3bd9c9867c989eadfcb6c01bf38c965739935d9585f50"
+      url "https://github.com/zuke-build/zuke/releases/download/cli-v2.15.0/zuke-2.15.0-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "ffbd0be55862ea781e4de0c8fdfb6c2c959d83972690fd9a0f704438cebea2f0"
     end
   end
 
